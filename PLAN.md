@@ -8,5 +8,4 @@ Free, with no API key. Also gives a single prompt for any AI, or a meta-prompt t
 - Try generated prompts in Claude Code and tighten the wording where it goes off track.
 - Fold the longer list of questions behind "More questions".
 - Saved history.
-- Publish to GitHub Pages.
 - Live AI suggestions (needs a server and an API key).
