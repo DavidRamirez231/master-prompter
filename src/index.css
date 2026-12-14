@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, -apple-system, sans-serif;
+  --color-dark: #07070f;
+  --color-card: #10101f;
+  --color-edge: #24244a;
+  --color-accent: #a78bfa;
+  --color-muted: #9a9eb5;
+}
+
+body {
+  background-color: var(--color-dark);
+  color: #ffffff;
+  min-height: 100vh;
+}
